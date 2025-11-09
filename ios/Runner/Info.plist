@@ -1,0 +1,8 @@
+ <key>NSCameraUsageDescription</key>
+<string>Aplikasi membutuhkan akses kamera untuk mengambil
+foto.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Aplikasi membutuhkan akses galeri untuk memilih
+foto.</string>
+<key>NSMicrophoneUsageDescription</key>
+<string>Diperlukan jika merekam video dengan suara.</string>
